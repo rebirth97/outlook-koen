@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>한영 대조 메일 설치 안내</title>
+<style>
+:root { --bg: #f3f5f9; --card: #fff; --text: #1b2130; --muted: #5d6678; --line: #dde2ec; --accent: #1f5fd0; --on-accent: #fff; --note: #fff6dd; --note-line: #e5c766; --note-text: #5f4700; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14171d; --card: #1f242d; --text: #e8ebf2; --muted: #a2abbc; --line: #343b48; --accent: #8ab4ff; --on-accent: #0d1a33; --note: #3a3118; --note-line: #6d5c2b; --note-text: #f4dfa2; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+h1 { font-size: 28px; line-height: 1.3; margin: 0 0 6px; }
+.lead { color: var(--muted); margin: 0 0 20px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 16px; }
+h2 { font-size: 20px; margin: 0 0 10px; }
+h3 { font-size: 16px; margin: 22px 0 8px; }
+p { margin: 8px 0; }
+a { color: var(--accent); }
+ol { list-style: none; counter-reset: step; margin: 0; padding: 0; }
+ol li { counter-increment: step; position: relative; padding-left: 38px; margin: 10px 0; }
+ol li::before { content: counter(step); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 14px; font-weight: 700; line-height: 26px; text-align: center; }
+ul { margin: 8px 0; padding-left: 22px; }
+.hint { color: var(--muted); font-size: 14px; }
+.warn { background: var(--note); border: 1px solid var(--note-line); color: var(--note-text); border-radius: 12px; padding: 14px 18px; }
+.warn p { margin: 4px 0 0; }
+blockquote { margin: 8px 0; padding: 10px 14px; background: var(--bg); border-radius: 8px; }
+@media print {
+  :root { --bg: #fff; --card: #fff; --text: #000; --muted: #444; --line: #bbb; --accent: #1f5fd0; --on-accent: #fff; --note: #fff; --note-line: #888; --note-text: #000; }
+  body { font-size: 11pt; }
+  main { max-width: none; padding: 0; }
+  li, .warn, blockquote { break-inside: avoid; }
+  h2, h3 { break-after: avoid; }
+  ol li::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>한영 대조 메일 설치 안내</h1>
+  <p class="lead">Outlook 메일을 문장별 한국어-영어 대조로 보여줍니다. 설치 없이 웹페이지로도 쓸 수 있습니다.</p>
+
+  <div class="warn">
+    <strong>개인정보 주의</strong>
+    <p>번역할 때 메일 제목과 본문이 Google 번역 서버로 전송되고, 실패하면 MyMemory 서버로 전송됩니다. 회사 기밀이나 개인정보가 담긴 메일에는 사용하지 마세요.</p>
+  </div>
+
+  <section>
+    <h2>설치 없이 쓰기 (웹버전)</h2>
+    <ol>
+      <li><a href="https://rebirth97.github.io/outlook-koen/">rebirth97.github.io/outlook-koen</a>에 접속하거나 <strong>index.html</strong> 파일을 브라우저로 엽니다.</li>
+      <li>메일 내용을 복사해 입력창에 붙여넣습니다.</li>
+      <li><strong>대조 보기</strong>를 누릅니다.</li>
+    </ol>
+    <p class="hint">"한국어 샘플", "영어 샘플" 버튼으로 먼저 시험해 볼 수 있습니다. 번역에는 인터넷 연결이 필요합니다.</p>
+  </section>
+
+  <section>
+    <h2>Outlook에 설치하기</h2>
+    <p>먼저 저장소에서 <strong>manifest.xml</strong> 파일을 내려받은 뒤, 사용하는 Outlook에 맞는 방법을 따르세요. 메뉴 이름은 버전에 따라 조금 다를 수 있습니다.</p>
+
+    <h3>웹 Outlook (outlook.office.com / outlook.live.com)</h3>
+    <ol>
+      <li>설정 또는 앱 메뉴에서 <strong>추가 앱</strong>을 엽니다.</li>
+      <li><strong>사용자 지정 앱 추가 → 파일에서 추가</strong>를 누릅니다.</li>
+      <li><strong>manifest.xml</strong>을 선택하고 설치를 확인합니다.</li>
+    </ol>
+    <p class="hint">메뉴가 다르면 "앱 가져오기 → 내 추가 기능 → 사용자 지정 추가 기능 추가"를 찾아보세요.</p>
+
+    <h3>새 Outlook (Windows)</h3>
+    <ol>
+      <li><strong>홈</strong> 리본에서 <strong>앱 → 앱 추가</strong>를 누릅니다.</li>
+      <li><strong>사용자 지정 앱 추가 → 파일 업로드</strong>에서 <strong>manifest.xml</strong>을 선택합니다.</li>
+    </ol>
+
+    <h3>클래식 Outlook (Windows)</h3>
+    <ol>
+      <li><strong>파일 → 추가 기능 관리</strong>를 누릅니다. 웹 페이지가 열립니다.</li>
+      <li><strong>내 추가 기능 → 사용자 지정 추가 기능 추가</strong>에서 <strong>manifest.xml</strong>을 선택합니다.</li>
+    </ol>
+
+    <h3>설치 후 사용하기</h3>
+    <ol>
+      <li>메일을 엽니다.</li>
+      <li>리본의 <strong>한영 대조</strong> 버튼을 누릅니다.</li>
+      <li>옆 패널에서 대조를 확인합니다.</li>
+    </ol>
+    <p class="hint">패널을 고정(핀)하면 다른 메일로 옮길 때 자동으로 다시 읽습니다. 고정을 지원하지 않는 버전에서는 메일마다 버튼을 다시 누르세요.</p>
+  </section>
+
+  <section>
+    <h2>회사 정책으로 막힐 때</h2>
+    <p>"사용자 지정 앱" 메뉴가 없거나 업로드가 차단되면 관리자 정책 때문일 수 있습니다. 회사 정책이 허용하는 범위에서 웹버전을 사용하거나, 관리자에게 이렇게 요청하세요.</p>
+    <blockquote>Outlook 사용자 지정 추가 기능(manifest.xml, 메일 읽기 권한)을 배포하거나 업로드를 허용해 주실 수 있나요?</blockquote>
+  </section>
+
+  <section>
+    <h2>알아 둘 점</h2>
+    <ul>
+      <li>Google 번역은 비공식 주소를 사용하므로 예고 없이 막힐 수 있습니다. 그때는 MyMemory로 자동 전환합니다.</li>
+      <li>MyMemory에는 익명 사용자 일일 한도가 있습니다.</li>
+      <li>긴 메일은 문단별로 차례로 번역하므로 시간이 걸립니다.</li>
+      <li>기계 번역이므로 틀린 표현이 있을 수 있습니다.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
