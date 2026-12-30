@@ -8,9 +8,9 @@
   <DefaultLocale>ko-KR</DefaultLocale>
   <DisplayName DefaultValue="한영 대조 메일"/>
   <Description DefaultValue="메일을 문장별 한국어-영어 대조로 보여줍니다. 번역을 위해 본문이 외부 번역 서버로 전송됩니다."/>
-  <IconUrl DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-64.png"/>
-  <HighResolutionIconUrl DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-128.png"/>
-  <SupportUrl DefaultValue="https://rebirth97.github.io/outlook-koen/"/>
+  <IconUrl DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-128.png"/>
+  <SupportUrl DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/"/>
   <AppDomains>
     <AppDomain>https://translate.googleapis.com</AppDomain>
     <AppDomain>https://api.mymemory.translated.net</AppDomain>
@@ -26,7 +26,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://rebirth97.github.io/outlook-koen/taskpane.html"/>
+        <SourceLocation DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/taskpane.html"/>
         <RequestedHeight>450</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -70,12 +70,12 @@
     </Hosts>
     <Resources>
       <bt:Images>
-        <bt:Image id="icon16" DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-16.png"/>
-        <bt:Image id="icon32" DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-32.png"/>
-        <bt:Image id="icon80" DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-80.png"/>
+        <bt:Image id="icon16" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-16.png"/>
+        <bt:Image id="icon32" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-32.png"/>
+        <bt:Image id="icon80" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="taskpaneUrl" DefaultValue="https://rebirth97.github.io/outlook-koen/taskpane.html"/>
+        <bt:Url id="taskpaneUrl" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="groupLabel" DefaultValue="한영 대조"/>
@@ -123,12 +123,12 @@
       </Hosts>
       <Resources>
         <bt:Images>
-          <bt:Image id="icon16" DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-16.png"/>
-          <bt:Image id="icon32" DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-32.png"/>
-          <bt:Image id="icon80" DefaultValue="https://rebirth97.github.io/outlook-koen/assets/icon-80.png"/>
+          <bt:Image id="icon16" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-16.png"/>
+          <bt:Image id="icon32" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-32.png"/>
+          <bt:Image id="icon80" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/assets/icon-80.png"/>
         </bt:Images>
         <bt:Urls>
-          <bt:Url id="taskpaneUrl" DefaultValue="https://rebirth97.github.io/outlook-koen/taskpane.html"/>
+          <bt:Url id="taskpaneUrl" DefaultValue="https://cdn.jsdelivr.net/gh/rebirth97/outlook-koen@main/taskpane.html"/>
         </bt:Urls>
         <bt:ShortStrings>
           <bt:String id="groupLabel" DefaultValue="한영 대조"/>
